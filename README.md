@@ -1,6 +1,8 @@
 # makefun-tiny-checkers-20261201
 
 [![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/efrendi111094-crypto/makefun-tiny-checkers-20261201/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/efrendi111094-crypto/makefun-tiny-checkers-20261201/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 A checkers engine in 4 KB of Python for make.fun's "The strongest checkers engine in 4 KB of Python" bounty. It plays the house gauntlet — twelve levels from a random mover up to a 125,000-node alpha-beta search giving a man or two men's odds — through the trial env, one game after another, and is rated by Elo against their calibrated ladder.
 
